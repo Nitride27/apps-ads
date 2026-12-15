@@ -186,3 +186,33 @@ details[open]::details-content{block-size:auto}
  .tracker th,.tracker td{height:36px}
 }
 .sheet+p .note{margin-left:10px}
+/* guide-pages:start */
+:root{--g-card:var(--card);--g-ink:var(--ink);--g-muted:var(--muted);--g-accent:var(--pen);--g-on-accent:#fff;--g-line:var(--line);--g-link:var(--pen)}
+.guide .crumbs{font-size:14px;color:var(--g-muted);margin-top:18px}
+.guide .answer{font-size:19px;line-height:1.55;border-left:5px solid var(--g-accent);padding:4px 0 4px 16px;margin:14px 0 18px}
+.guide .art-page ul,.guide .art-page ol{padding-left:22px;line-height:1.7}
+.guide .art-page li{margin:4px 0}
+.guide .related{columns:2;gap:24px}
+@media (max-width:760px){.guide .related{columns:1}}
+.guide .sheet{margin:10px 0}
+.guide .sheet-h{display:none;font-weight:700;margin:0 0 8px}
+.guide .ws{border-collapse:collapse;margin:6px 0 10px;border:2px solid var(--g-ink)}
+.guide .ws td{width:min(9vw,40px);height:min(9vw,40px);text-align:center;font:700 clamp(18px,5vw,28px)/1 system-ui,sans-serif;color:var(--g-ink);padding:0}
+.guide .sheet.show .ws td.a{background:var(--g-accent);color:var(--g-card)}
+.guide .art-page .wl li{margin:0}
+.guide .wl{columns:2;list-style:none;padding:0;font:700 20px/1.6 system-ui,sans-serif;letter-spacing:.06em;max-width:420px}
+.guide .sheet-btns{display:flex;gap:10px;flex-wrap:wrap}
+.guide .pbtn{font:600 15px system-ui,sans-serif;padding:9px 16px;border-radius:999px;border:2px solid var(--g-ink);background:var(--g-card);color:var(--g-ink);cursor:pointer}
+@media print{
+ @page{margin:12mm}
+ body.guide{background:#fff!important}
+ body.guide *{visibility:hidden}
+ body[data-print="p1"] #p1,body[data-print="p1"] #p1 *,body[data-print="p2"] #p2,body[data-print="p2"] #p2 *,body[data-print="p3"] #p3,body[data-print="p3"] #p3 *{visibility:visible;color:#000!important}
+ .guide .sheet{position:absolute;left:0;top:0;width:100%}
+ .guide .sheet-h{display:block;font-size:20pt}
+ .guide .ws{border-color:#000}
+ .guide .ws td{width:15mm;height:15mm;font-size:24pt}
+ .guide .sheet.show .ws td.a{background:#ddd}
+ .guide .wl{font-size:18pt;max-width:none;columns:3}
+}
+/* guide-pages:end */
