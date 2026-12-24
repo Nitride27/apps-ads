@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flipday: days since counter with a tear-off calendar and widgets</title>
+<meta name="description" content="Count the days since anything on a tear-off calendar: habits, chores, birthdays, couples. Free widgets, no account. Tear a page right here.">
+<link rel="canonical" href="https://apps.samridhashrestha.com.np/dayssince/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#F3EEE3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samridha Shrestha Apps">
+<meta property="og:title" content="Flipday: days since counter with a tear-off calendar and widgets">
+<meta property="og:description" content="Count the days since anything on a tear-off calendar: habits, chores, birthdays, couples. Free widgets, no account. Tear a page right here.">
+<meta property="og:url" content="https://apps.samridhashrestha.com.np/dayssince/">
+<meta property="og:image" content="https://apps.samridhashrestha.com.np/dayssince/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../app-base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+<script>document.documentElement.className="js"</script>
+<script defer src="../app-base.js?v=1"></script>
+<script defer src="art.js?v=1"></script>
+<script defer src="page.js?v=1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Flipday","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://apps.samridhashrestha.com.np/dayssince/","image":"https://apps.samridhashrestha.com.np/dayssince/icon.png","screenshot":"https://apps.samridhashrestha.com.np/dayssince/shots/1.webp","description":"Count the days since anything on a tear-off calendar: habits, chores, birthdays, couples. Free widgets, no account. Tear a page right here.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
+</head>
+<body>
+<!-- Not on Google Play yet. When it is, swap each "Coming soon" line for a link to https://play.google.com/store/apps/details?id=com.dayssincepad.app -->
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top-bg"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Flipday</a><nav aria-label="Page"><a href="#w">Pads</a><a href="#wi">Widgets</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav></header></div>
+<main id="main">
+<section class="hero"><div class="wrap two">
+<div><h1>Days since anything.</h1>
+<p class="lead">Flipday is a tear-off calendar for whatever you want to count. Hang up a pad and see the days. Start over? Tear off the page.</p>
+<form class="make" id="make"><label>What are you counting?<input id="what" value="Without a cigarette" maxlength="26" autocomplete="off"></label><label>Since, or until<input id="when" type="date" required></label>
+<div class="seg" id="unit" role="group" aria-label="Count in"><button type="button" aria-pressed="true" data-u="days">Days</button><button type="button" aria-pressed="false" data-u="weeks">Weeks</button><button type="button" aria-pressed="false" data-u="months">Months</button></div></form>
+<p class="soon">Coming soon to Google Play</p><p class="small">For Android. Free, paid for by ads. No account.</p></div>
+<div class="hang">
+<div class="pad" id="pad"><i class="nail" aria-hidden="true"></i><div class="bind"><span id="kind">Days since</span></div>
+<div class="under" aria-hidden="true"><b>0</b></div>
+<div class="sheet" id="sheet"><p class="mon" id="mon"></p><p class="lab" id="lab">Day</p><div class="num" id="num" aria-live="polite"></div><p class="ttl" id="ttl"></p><p class="wk" id="wk"></p><p class="due" id="due"></p><span class="stamp" id="stamp" hidden></span><i class="curl" aria-hidden="true"></i></div></div>
+<div class="acts"><button class="btn red" id="tear">Tear off the page</button><button class="btn" id="plus">Let a day pass</button></div>
+<p class="small ctr" id="hint">Or pull the page down with your finger.</p>
+<div class="tal" id="tal"></div>
+</div></div>
+<div class="wrap pilebox"><p class="stats" id="stats" aria-live="polite"></p><ol class="pile" id="pile" aria-label="Torn pages"></ol></div>
+</section>
+
+<section class="wall" aria-labelledby="w"><div class="wrap"><h2 id="w" data-rv>One nail for each thing you keep forgetting.</h2>
+<div class="slide"><label for="go">Let time pass: <b id="gone">today</b></label><input id="go" type="range" min="0" max="60" value="0"></div>
+<div class="pads" id="pads"></div><p class="wallsay" id="wallsay" aria-live="polite"></p></div></section>
+
+<section aria-labelledby="y"><div class="wrap"><h2 id="y" data-rv>A bad day costs one page, not the whole year.</h2>
+<p>Every square is a day. Tap one to tear it. Your best run and your total stay, however often you start over.</p>
+<div class="grid" id="grid" role="group" aria-label="The last 12 months"></div>
+<div class="nums"><p><b id="g-kept"></b>of days kept</p><p><b id="g-best"></b>best run</p><p><b id="g-tot"></b>days in all</p><p><b id="g-sav"></b>not spent</p></div>
+<label class="cost">One day costs <input id="cost" type="range" min="1" max="25" value="9"><output id="costv">$9</output></label></div></section>
+
+<section class="live" aria-labelledby="lv"><div class="wrap"><h2 id="lv" data-rv>Down to the second, if you like.</h2><p>Give a pad its exact start time and it keeps a live clock. This one started when you opened the page.</p><div class="flaps" id="flaps" role="timer" aria-label="Time since you opened this page"></div></div></section>
+
+<section aria-labelledby="wi"><div class="wrap two"><div><h2 id="wi" data-rv>Free widgets, any size.</h2><p>The count sits on your home screen, so you see it without opening anything. Widgets are never behind a paywall. A private pad hides its name.</p>
+<div class="seg" id="wsize" role="group" aria-label="Widget size"><button aria-pressed="false" data-s="s">Small</button><button aria-pressed="true" data-s="m">Square</button><button aria-pressed="false" data-s="l">Wide</button></div>
+<div class="seg" style="margin-top:.6rem"><button id="wdark" aria-pressed="false">Dark</button><button id="wpriv" aria-pressed="false">Private</button></div></div>
+<div class="phone"><div class="wid m" id="wid"><div class="wpad"><i></i><b>143</b><span id="wname">Without a cigarette</span></div><div class="wside"><strong>7 to go to 150</strong><em>Look at that pile grow.</em></div><div class="wtal" id="wtal"></div></div><div class="dock" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div></div></section>
+
+<section class="more" aria-labelledby="mo"><div class="wrap"><h2 id="mo" data-rv>Also on the pad</h2><ul class="facts"><li data-rv><b>Nudges</b>Set one for a chore. The pad turns red when it’s due again.</li><li data-rv><b>Birthdays</b>Counts down, says hello on the day, then starts again for next year.</li><li data-rv><b>Couples</b>Count the first day as day 1, with a reminder for the anniversary.</li><li data-rv><b>Forgot to log it?</b>Pick the day it happened. Tore it by mistake? Undo.</li><li data-rv><b>App lock</b>Opens with your fingerprint, face or PIN.</li><li data-rv><b>New phone</b>Save a backup file and open it there.</li></ul></div><ul class="shelf" tabindex="0" aria-label="Pictures of the app"><li><img src="shots/1.webp" width="500" height="889" loading="lazy" alt="Days since anything"></li><li><img src="shots/2.webp" width="500" height="889" loading="lazy" alt="Tear the page"></li><li><img src="shots/3.webp" width="500" height="889" loading="lazy" alt="Widgets"></li><li><img src="shots/4.webp" width="500" height="889" loading="lazy" alt="Countdown"></li><li><img src="shots/5.webp" width="500" height="889" loading="lazy" alt="Together"></li><li><img src="shots/6.webp" width="500" height="889" loading="lazy" alt="Milestone stamps"></li><li><img src="shots/7.webp" width="500" height="889" loading="lazy" alt="Your reason on the page"></li><li><img src="shots/8.webp" width="500" height="889" loading="lazy" alt="Ideas for pads"></li></ul></section>
+<section class="faq" aria-labelledby="faq"><div class="wrap"><h2 id="faq">Questions</h2><div style="margin-top:1.6rem"><details><summary>What happens when I start over?</summary><p>You tear off the page. The count goes back to the start, but the page goes on your pile, and your best run and total stay.</p></details><details><summary>Can it count down?</summary><p>Yes. Pick a date ahead and it counts the days to go. On the day it flips over and starts counting up. Birthdays come round every year.</p></details><details><summary>Do widgets cost anything?</summary><p>No. Every size is free.</p></details><details><summary>Is what I count private?</summary><p>It stays on your phone. A private pad hides its name on widgets and notifications, and the app can ask for your fingerprint, face or PIN.</p></details><details><summary>How do I move to a new phone?</summary><p>Save a backup file, keep it anywhere you like, and open it on the new phone.</p></details><details><summary>Are there ads?</summary><p>Yes, that’s what pays for it: a small banner and now and then a full-screen ad after you tear a page.</p></details></div></div></section>
+</main>
+<footer class="foot wrap"><span>© 2026 Samridha Shrestha · MadAxe Studios</span><a href="privacy.html">Privacy</a><a href="mailto:samridhashrestha10@gmail.com">Email</a><a href="../">More apps</a></footer>
+</body>
+</html>

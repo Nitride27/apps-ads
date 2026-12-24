@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog Whistle: whistle, clicker and training plans for Android</title>
+<meta name="description" content="A dog whistle from 1 to 22 kHz, a clicker, a sound board, a bark alarm and five training plans. Blow the whistle and check your hearing right here.">
+<link rel="canonical" href="https://apps.samridhashrestha.com.np/dogwhistle/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#FFCFDB">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samridha Shrestha Apps">
+<meta property="og:title" content="Dog Whistle: whistle, clicker and training plans for Android">
+<meta property="og:description" content="A dog whistle from 1 to 22 kHz, a clicker, a sound board, a bark alarm and five training plans. Blow the whistle and check your hearing right here.">
+<meta property="og:url" content="https://apps.samridhashrestha.com.np/dogwhistle/">
+<meta property="og:image" content="https://apps.samridhashrestha.com.np/dogwhistle/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../app-base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+<script>document.documentElement.className="js"</script>
+<script defer src="../app-base.js?v=1"></script>
+<script defer src="art.js?v=1"></script>
+<script defer src="tone.js?v=1"></script>
+<script defer src="courses.js?v=1"></script>
+<script defer src="page.js?v=1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dog Whistle","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://apps.samridhashrestha.com.np/dogwhistle/","image":"https://apps.samridhashrestha.com.np/dogwhistle/icon.png","screenshot":"https://apps.samridhashrestha.com.np/dogwhistle/shots/1.webp","description":"A dog whistle from 1 to 22 kHz, a clicker, a sound board, a bark alarm and five training plans. Blow the whistle and check your hearing right here.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
+</head>
+<body>
+<!-- Not on Google Play yet. When it is, swap each "Coming soon" line for a link to https://play.google.com/store/apps/details?id=com.dogwhistletone.app -->
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top-bg"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Dog Whistle</a><nav aria-label="Page"><a href="#hc">Hearing check</a><a href="#t">Training</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav></header></div>
+<main id="main">
+<section class="hero" aria-labelledby="h"><div class="wrap two"><div><h1 id="h">Your pocket dog whistle and training buddy.</h1><p class="lead">A high whistle, a clicker, a board of sounds dogs notice, and plans that teach your dog what they mean.</p><p class="soon">Coming soon to Google Play</p><p class="small">For Android. Free, paid for by ads. No account.</p></div>
+<div class="kennel"><div class="rings" id="rings" aria-hidden="true"><i></i><i></i><i></i></div><button class="pip" id="pip" aria-label="Pip the pup. Tap to boop the nose"></button></div></div>
+<div class="wrap"><div class="wh" id="wh"><div class="rd"><p><output id="khz">12.0</output> kHz</p><p id="who" aria-live="polite"></p></div><canvas id="wave" width="1000" height="120" aria-hidden="true"></canvas>
+<label class="sr" for="hz">Pitch</label><input id="hz" type="range" min="1000" max="22000" step="100" value="12000"><div class="scale" aria-hidden="true"><span>1</span><span>8</span><span>15</span><span>22 kHz</span></div>
+<div class="row"><button class="blow" id="blow" aria-pressed="false">Blow the whistle</button><div class="seg" id="mode" role="group" aria-label="Pattern"><button aria-pressed="true" data-m="steady">Steady</button><button aria-pressed="false" data-m="pulse">Pulse</button><button aria-pressed="false" data-m="fast">Fast pulse</button><button aria-pressed="false" data-m="warble">Warble</button></div><div class="seg" id="vol" role="group" aria-label="Loudness"><button aria-pressed="true" data-v=".08">Soft</button><button aria-pressed="false" data-v=".25">Medium</button></div></div>
+<p class="small">This makes a real sound. Turn your volume down first, keep it away from ears, and expect any dog in the room to look at you. Stops by itself after 30 seconds.</p></div></div></section>
+
+<section class="hear" aria-labelledby="hc"><div class="wrap two"><div><h2 id="hc" data-rv>Find the note only your dog hears.</h2><p>A tone climbs from 8 kHz. Tap the moment it vanishes. Set the whistle just above that and it becomes a quiet signal between the two of you.</p><button class="btn" id="sweep">Start the hearing check</button><p id="res" class="res" aria-live="polite">Best with headphones off and the room quiet.</p></div>
+<div class="lad" id="lad"><svg viewBox="0 0 420 400" role="img" aria-label="Hearing ranges: most people up to about 20 kHz, dogs up to about 45 kHz"></svg></div></div></section>
+
+<section class="kit" aria-labelledby="k"><div class="wrap"><h2 id="k" data-rv>Click, treat, repeat.</h2><p>The clicker marks the exact moment your dog gets it right. The sounds are the app’s own, made on the spot.</p>
+<div class="kitg"><button class="click" id="click"><b>Click</b><span id="clicks">0 clicks</span></button><div class="snd" id="snd"></div></div></div></section>
+
+<section class="bark" aria-labelledby="b"><div class="wrap two"><div><h2 id="b" data-rv>Out for an hour? Leave a phone listening.</h2><p>Set the line. When barking crosses it, the app answers with a short whistle or your own recorded cue, waits five seconds, and writes it down. You come home to a bark report.</p><div class="row"><button class="btn" id="woof">Make Pip bark</button><button class="btn alt" id="knock">Knock at the door</button></div><p class="small">In the app the microphone runs only while the Listen screen is open and you switched it on. Nothing is uploaded.</p></div>
+<div class="meter"><svg id="mt" viewBox="0 0 460 240" aria-hidden="true"></svg><label>Answer above this line<input id="line" type="range" min="25" max="90" value="60"></label><p id="rep" aria-live="polite">No barks yet.</p></div></div></section>
+
+<section class="train" aria-labelledby="t"><div class="wrap"><h2 id="t" data-rv>Five plans. One small step a day.</h2><div class="seg" id="plans" role="group" aria-label="Plans"></div><div class="plan"><div><p id="intro"></p><ol id="steps"></ol></div><div class="trail"><button class="pip sm" id="pip2" aria-label="Pip the pup"></button><div class="bowl" aria-hidden="true"><div id="treats"></div></div><p id="done" aria-live="polite"></p></div></div></div></section>
+
+<section aria-labelledby="m"><div class="wrap"><h2 id="m" data-rv>Also in the kit</h2><ul class="facts"><li data-rv><b>Your own cue</b>Record a name or “come!”, up to five seconds, and it joins the board.</li><li data-rv><b>One pitch for the family</b>Save the note your dog answers to.</li><li data-rv><b>Up to five dogs</b>Each with its own profile, treats and streak.</li><li data-rv><b>A nudge to practise</b>Set a training reminder for any time.</li></ul></div><ul class="shelf" tabindex="0" aria-label="Pictures of the app"><li><img src="shots/1.webp" width="500" height="889" loading="lazy" alt="Meet Pip"></li><li><img src="shots/2.webp" width="500" height="889" loading="lazy" alt="The whistle"></li><li><img src="shots/3.webp" width="500" height="889" loading="lazy" alt="Clicker and sounds"></li><li><img src="shots/4.webp" width="500" height="889" loading="lazy" alt="Bark alarm"></li><li><img src="shots/5.webp" width="500" height="889" loading="lazy" alt="Treats and streaks"></li></ul></section>
+<section class="faq" aria-labelledby="faq"><div class="wrap"><h2 id="faq">Questions</h2><div style="margin-top:1.6rem"><details><summary>Will it stop my dog barking?</summary><p>Not by itself. A whistle is a cue you teach, not an off switch. Pair it with treats and it works better every time.</p></details><details><summary>I can’t hear anything. Is it broken?</summary><p>Probably not. Many adults hear nothing above about 15 kHz, and phone speakers fade near 18 to 20 kHz. If your dog doesn’t react, try a lower pitch such as 4 kHz.</p></details><details><summary>Is it safe for my dog’s ears?</summary><p>Keep the volume moderate and never hold the speaker close to an animal’s ears. Cats and other pets hear high notes too.</p></details><details><summary>Does the app record my home?</summary><p>Only when you switch on a listening feature, and only while that screen is open. The bark alarm measures loudness and throws the sound away. Nothing is uploaded.</p></details><details><summary>Which languages does it speak?</summary><p>English, German, Spanish, French and Portuguese.</p></details><details><summary>Are there ads?</summary><p>Yes, that pays for it: a small banner, sometimes a full-screen ad, and a day without them if you watch a video.</p></details></div></div></section>
+</main>
+<footer class="foot wrap"><span>© 2026 Samridha Shrestha · MadAxe Studios</span><a href="privacy.html">Privacy</a><a href="mailto:samridhashrestha10@gmail.com">Email</a><a href="../">More apps</a></footer>
+</body>
+</html>

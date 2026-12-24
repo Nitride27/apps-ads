@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brakko: bracket and tournament maker for Android</title>
+<meta name="description" content="Knockout, double elimination, league, groups and Swiss. Type the teams, tap the winners. Run a whole tournament on this page.">
+<link rel="canonical" href="https://apps.samridhashrestha.com.np/bracket/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#0E3B2C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samridha Shrestha Apps">
+<meta property="og:title" content="Brakko: bracket and tournament maker for Android">
+<meta property="og:description" content="Knockout, double elimination, league, groups and Swiss. Type the teams, tap the winners. Run a whole tournament on this page.">
+<meta property="og:url" content="https://apps.samridhashrestha.com.np/bracket/">
+<meta property="og:image" content="https://apps.samridhashrestha.com.np/bracket/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/archivo-900i.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../app-base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+<script>document.documentElement.className="js"</script>
+<script defer src="../app-base.js?v=1"></script>
+<script defer src="art.js?v=1"></script>
+<script defer src="engine.js?v=1"></script>
+<script defer src="page.js?v=1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Brakko","operatingSystem":"Android","applicationCategory":"SportsApplication","url":"https://apps.samridhashrestha.com.np/bracket/","image":"https://apps.samridhashrestha.com.np/bracket/icon.png","screenshot":"https://apps.samridhashrestha.com.np/bracket/shots/1.webp","description":"Knockout, double elimination, league, groups and Swiss. Type the teams, tap the winners. Run a whole tournament on this page.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
+</head>
+<body>
+<!-- Not on Google Play yet. When it is, swap each "Coming soon" line for a link to https://play.google.com/store/apps/details?id=com.bracketmaker.app -->
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top-bg"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Brakko</a><nav aria-label="Page"><a href="#play">Try it</a><a href="#ch">Courts</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav></header></div>
+<main id="main">
+<section class="hero"><div class="wrap two"><div><h1>Run the whole tournament from one phone.</h1>
+<p class="lead">Type the teams, pick a format, tap the winners. Brakko works out the fixtures, the bracket and the table.</p>
+<p class="soon">Coming soon to Google Play</p><p class="small">For Android. Works offline. No account. Free, paid for by ads.</p></div>
+<div class="gusbox"><div class="g" id="gus"></div><p class="bub" id="bub" aria-live="polite">Go on, run one. The board below is real.</p></div></div></section>
+
+<section class="play" id="play" aria-labelledby="bh"><div class="wrap">
+<h2 id="bh" class="sr">Try a tournament</h2>
+<div class="fmt" id="fmt" role="group" aria-label="Format"><button aria-pressed="true" data-f="single">Knockout</button><button aria-pressed="false" data-f="double">Double elim</button><button aria-pressed="false" data-f="league">League</button><button aria-pressed="false" data-f="groups">Groups + cup</button><button aria-pressed="false" data-f="swiss">Swiss</button></div>
+<div class="board"><div class="bhead"><div><h3 id="tname">Friday pool cup</h3><p id="prog" aria-live="polite"></p></div><div class="tools"><button id="auto">Play it for me</button><button id="undo">Undo</button><button id="reset">Start over</button><button id="edit" aria-expanded="false" aria-controls="teams">Teams</button></div></div>
+<form class="teams" id="teams" hidden><label for="names">One team per line, 3 to 16 of them. Odd numbers are fine.</label><textarea id="names" rows="8" spellcheck="false"></textarea><div><button class="btn" id="apply">Use these teams</button><button class="btn alt" id="shuf" type="button">Draw them at random</button></div><p id="terr" role="alert"></p></form>
+<div class="view" id="view"></div>
+<div class="won" id="won" hidden><div class="g" id="champ"></div><div><p>Champion</p><strong id="cname"></strong><button class="btn" id="poster">Save the poster</button></div></div>
+</div><p class="tip">Tap a name to send it through, tap again to take it back. Tap a score box to count a goal.</p></div></section>
+
+<section class="draw" aria-labelledby="dh"><div class="wrap two"><div><h2 id="dh" data-rv>The draw, name by name.</h2><p>Everybody watches one phone. Names come out of the hat one at a time, so film it for the group chat. Prefer it fair? Top seeds are kept apart until late, and byes go to them when the number is odd.</p><button class="btn gold" id="hat">Start the draw</button></div><ol class="slots" id="slots" aria-live="polite"></ol></div></section>
+
+<section class="courts" aria-labelledby="ch"><div class="wrap"><h2 id="ch" data-rv>Three tables, no waiting around.</h2><p>Tell the app how many tables or courts you have. It calls the next game as each one ends, and never puts a team on two at once. Tap who won.</p><div class="tabs3" id="tabs3"></div><p id="cnext" class="cnext" aria-live="polite"></p></div></section>
+
+<section aria-labelledby="nh"><div class="wrap two"><div><h2 id="nh" data-rv>Cricket table? It does the net run rate.</h2><p>Enter runs and overs, and the table ranks on NRR like it should. There are also tables for football (3, 1, 0), wins only, and chess with half points.</p></div>
+<div class="nrr"><div id="inn"></div><table><caption class="sr">Table after this game</caption><thead><tr><th>Team</th><th>P</th><th>Pts</th><th>NRR</th></tr></thead><tbody id="ntab"></tbody></table></div></div></section>
+
+<section class="lim" aria-labelledby="mh"><div class="wrap"><h2 id="mh" data-rv>Match night, sorted</h2><ul class="facts"><li data-rv><b>128</b>teams in a knockout, 32 in a league.</li><li data-rv><b>2 legs</b>Ties on aggregate, penalties when it’s level.</li><li data-rv><b>Bo3, Bo5</b>Best-of series on any round, with a longer final.</li><li data-rv><b>Home + away</b>Everyone meets twice in leagues and groups.</li><li data-rv><b>Oops?</b>Change an early result and the later rounds clean themselves up.</li><li data-rv><b>One file</b>Back up every bracket and open it on a new phone.</li></ul></div><ul class="shelf" tabindex="0" aria-label="Pictures of the app"><li><img src="shots/1.webp" width="500" height="889" loading="lazy" alt="Your brackets"></li><li><img src="shots/2.webp" width="500" height="889" loading="lazy" alt="Knockout"></li><li><img src="shots/3.webp" width="500" height="889" loading="lazy" alt="League table"></li><li><img src="shots/4.webp" width="500" height="889" loading="lazy" alt="Groups"></li><li><img src="shots/5.webp" width="500" height="889" loading="lazy" alt="Swiss"></li><li><img src="shots/6.webp" width="500" height="889" loading="lazy" alt="Courts"></li><li><img src="shots/7.webp" width="500" height="889" loading="lazy" alt="Formats"></li><li><img src="shots/8.webp" width="500" height="889" loading="lazy" alt="Champion"></li></ul></section>
+<section class="faq" aria-labelledby="faq"><div class="wrap"><h2 id="faq">Questions</h2><div style="margin-top:1.6rem"><details><summary>Which formats are there?</summary><p>Knockout, double elimination, league (once or home and away), groups with a knockout after, and Swiss.</p></details><details><summary>What if the number of teams is odd?</summary><p>Byes are given out by themselves, to the top seeds first.</p></details><details><summary>How many teams can play?</summary><p>Up to 128 in a knockout, 64 in groups and 32 in a league.</p></details><details><summary>Can I set the matchups myself?</summary><p>Yes. Choose “as typed” and lines 1 and 2 play each other, then 3 and 4, and so on.</p></details><details><summary>Does it work without internet?</summary><p>Yes. Everything is on your phone, so a hall with no signal is fine.</p></details><details><summary>Are there ads?</summary><p>Yes: a small banner, and sometimes a full-screen ad after a champion is crowned.</p></details></div></div></section>
+</main>
+<footer class="foot wrap"><span>© 2026 Samridha Shrestha · MadAxe Studios</span><a href="privacy.html">Privacy</a><a href="mailto:samridhashrestha10@gmail.com">Email</a><a href="../">More apps</a></footer>
+</body>
+</html>

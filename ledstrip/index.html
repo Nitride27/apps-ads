@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pavlume: Bluetooth LED strip controller and remote for Android</title>
+<meta name="description" content="Turn your phone into the remote for Bluetooth LED strips: any color, 20 scenes, music, timers, wake-up light and an infrared remote. Try it on the page.">
+<link rel="canonical" href="https://apps.samridhashrestha.com.np/ledstrip/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#1C1830">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samridha Shrestha Apps">
+<meta property="og:title" content="Pavlume: Bluetooth LED strip controller and remote for Android">
+<meta property="og:description" content="Turn your phone into the remote for Bluetooth LED strips: any color, 20 scenes, music, timers, wake-up light and an infrared remote. Try it on the page.">
+<meta property="og:url" content="https://apps.samridhashrestha.com.np/ledstrip/">
+<meta property="og:image" content="https://apps.samridhashrestha.com.np/ledstrip/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/familjen-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../app-base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+<script>document.documentElement.className="js"</script>
+<script defer src="../app-base.js?v=1"></script>
+<script defer src="art.js?v=1"></script>
+<script defer src="page.js?v=1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pavlume","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://apps.samridhashrestha.com.np/ledstrip/","image":"https://apps.samridhashrestha.com.np/ledstrip/icon.png","screenshot":"https://apps.samridhashrestha.com.np/ledstrip/shots/1.webp","description":"Turn your phone into the remote for Bluetooth LED strips: any color, 20 scenes, music, timers, wake-up light and an infrared remote. Try it on the page.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
+</head>
+<body>
+<!-- Not on Google Play yet. When it is, swap each "Coming soon" line for a link to https://play.google.com/store/apps/details?id=com.ledstriplight.app -->
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top-bg"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Pavlume</a><nav aria-label="Page"><a href="#sc">Scenes</a><a href="#ck">Does mine work?</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav></header></div>
+<main id="main">
+<section class="hero lit" aria-labelledby="h">
+<div class="stage"><svg id="room" viewBox="0 0 390 372" aria-hidden="true"></svg><div class="tv"><h1 id="h">Pull a color. Your LED strip turns with it.</h1></div></div>
+<div class="desk-bar wrap">
+<div class="seg" id="rooms" role="group" aria-label="Where the strip is"><button aria-pressed="true" data-k="tv">Behind the TV</button><button aria-pressed="false" data-k="bed">Around the bed</button><button aria-pressed="false" data-k="desk">On the desk</button></div>
+<label class="dim">Brightness <input id="level" type="range" min="5" max="100" value="100"></label>
+<button class="pw" id="power" aria-pressed="true">Light is on</button>
+</div>
+</section>
+<div class="led" aria-hidden="true"></div>
+<section class="fan-sec"><div class="wrap two">
+<div class="fanbox"><svg id="fan" viewBox="-42 -8 244 160"></svg></div>
+<div><h2>That’s Rivet. His tail is your remote.</h2>
+<p>Pull a feather and every light on this page changes, the way a strip does with the app. <b id="now">Signal red.</b></p>
+<p>Pavlume turns your phone into the remote for Bluetooth LED strips: behind the TV, around the bed, under the desk. Pick a ready color, mix your own, or slide from candle to ice white.</p>
+<div class="whites" id="whites" role="group" aria-label="Whites"></div>
+<p class="soon"><b>Coming soon to Google Play.</b> For Android. No account.</p></div>
+</div></section>
+
+<section class="scenes" aria-labelledby="sc"><div class="wrap">
+<h2 id="sc" data-rv>Twenty scenes. Tap one and watch the room.</h2>
+<div class="sc-grid"><div class="lit mini"><svg data-room="bed" viewBox="0 0 390 372" aria-hidden="true"></svg><p id="scname" aria-live="polite">Pick a scene</p></div><div id="sclist"></div></div>
+<p>In the app, moving scenes can keep going with the screen off, and you can build your own from up to four colors: fade, jump or breathe.</p>
+</div></section>
+
+<section class="music lit" aria-labelledby="mu"><div class="wrap two">
+<div><div class="card"><h2 id="mu">It dances if you do.</h2><p>Strips with a microphone in their control box follow the music by themselves. For the rest, the app listens with your phone while it’s open. The sound isn’t kept or sent anywhere.</p><button class="btn" id="beat" aria-pressed="false">Play a beat</button></div></div>
+<div class="dance"><svg id="dancer" viewBox="-42 -8 244 160" aria-hidden="true"></svg><div class="bars" id="bars" aria-hidden="true"></div></div>
+</div></section>
+
+<section aria-labelledby="su"><div class="wrap two">
+<div class="sun" id="sun"><svg data-room="bed" viewBox="0 0 390 372" aria-hidden="true"></svg><output id="clock">6:40</output></div>
+<div><h2 id="su" data-rv>Wake up with light, not with a noise.</h2><p>Pick a time and the strip gets slowly brighter over 20 minutes, like a sunrise. At night it can fade out while you fall asleep. Your phone does it on the days you choose.</p>
+<label for="dawn">Drag through the 20 minutes</label><input id="dawn" type="range" min="0" max="100" value="0"><button class="btn" id="dawnplay">Play the sunrise</button></div>
+</div></section>
+
+<section class="ir" aria-labelledby="irh"><div class="wrap two">
+<div><h2 id="irh" data-rv>Lost the little remote? It’s in here too.</h2><p>If your strip has no Bluetooth and your phone has an infrared light, the app becomes the 24 key or 44 key remote that came with it. Every button is where you know it. This one works on the page.</p></div>
+<div class="remote" id="remote" role="group" aria-label="24 key remote"><i aria-hidden="true"></i></div>
+</div></section>
+
+<section aria-labelledby="ph"><div class="wrap two">
+<div class="photo"><canvas id="pic" width="560" height="380" role="img" aria-label="The picture the colors come from"></canvas><div class="got" id="got" role="group" aria-label="Colors from the picture"></div></div>
+<div><h2 id="ph" data-rv>Take the colors out of a photo.</h2><p>A beach, a poster, your cat. Try one of yours: it’s read here in your browser and isn’t sent anywhere, same as in the app.</p><label class="btn">Choose a photo<input id="file" type="file" accept="image/*" class="sr"></label></div>
+</div></section>
+
+<section class="check" aria-labelledby="ck"><div class="wrap">
+<h2 id="ck" data-rv>Will it work with your strip?</h2>
+<p>Look up your strip’s name in your phone’s Bluetooth list, or in the app it came with, and type it here.</p>
+<div class="ask"><label class="sr" for="bt">Bluetooth name of your strip</label><input id="bt" placeholder="ELK-BLEDOM" autocomplete="off" spellcheck="false"><div class="seg" id="names" role="group" aria-label="Examples"><button>ELK-BLEDOM</button><button>LEDnetWF</button><button>SP110E</button><button>Tuya Wi-Fi</button></div></div>
+<p id="verdict" class="verdict" aria-live="polite">Type a name, or tap one.</p>
+</div></section>
+
+<section aria-labelledby="al"><div class="wrap"><h2 id="al" data-rv>And the everyday things</h2>
+<ul class="facts"><li data-rv><b>All your strips</b>Name each one after its place. Control one, or all at once.</li><li data-rv><b>Without opening the app</b>A home screen widget and a quick settings button.</li><li data-rv><b>Sleep timer</b>Off by itself, on the days and at the times you pick.</li><li data-rv><b>Red looks green?</b>Fix the color order of the strip in a few taps.</li><li data-rv><b>Less blue</b>A slider that takes the blue out of white light for the evening.</li><li data-rv><b>No strip yet?</b>Try everything with a pretend one.</li></ul></div>
+<ul class="shelf" tabindex="0" aria-label="Pictures of the app"><li><img src="shots/1.webp" width="500" height="889" loading="lazy" alt="Any color"></li><li><img src="shots/2.webp" width="500" height="889" loading="lazy" alt="Scenes"></li><li><img src="shots/3.webp" width="500" height="889" loading="lazy" alt="Music"></li><li><img src="shots/4.webp" width="500" height="889" loading="lazy" alt="Mix a color"></li><li><img src="shots/5.webp" width="500" height="889" loading="lazy" alt="Effects"></li><li><img src="shots/6.webp" width="500" height="889" loading="lazy" alt="Every strip at once"></li><li><img src="shots/7.webp" width="500" height="889" loading="lazy" alt="Warm to cool white"></li><li><img src="shots/8.webp" width="500" height="889" loading="lazy" alt="Timers"></li></ul></section>
+<section class="faq" aria-labelledby="faq"><div class="wrap"><h2 id="faq">Questions</h2><div style="margin-top:1.6rem"><details><summary>Which LED strips work?</summary><p>Bluetooth strips whose name starts with ELK-BLEDOM, ELK-BULB, MELK, LEDBLE, BJ_LED, SP110E, LEDDMX, KS03, KS04 or QHM, and some LEDnetWF models. Many cheap USB strips, TV backlights and neon ropes use one of these. A strip the app doesn’t know can be tried too.</p></details><details><summary>Does it work with Wi-Fi strips?</summary><p>No. Strips that only work over Wi-Fi are not supported.</p></details><details><summary>My strip came with a small remote and no Bluetooth.</summary><p>If your phone has an infrared light, Pavlume can be the 24 key or 44 key remote. Many phones don’t have one; the app tells you.</p></details><details><summary>Can it follow the picture on my TV?</summary><p>No. It can follow sound, not the picture.</p></details><details><summary>Are there ads?</summary><p>Yes, a small banner and now and then a full-screen ad, never when you open the app or switch a light. Watching one video turns ads off for 24 hours.</p></details><details><summary>Do I need an account or internet?</summary><p>No account. The lights work without internet.</p></details></div></div></section>
+</main>
+<footer class="foot wrap"><span>© 2026 Samridha Shrestha · MadAxe Studios</span><a href="privacy.html">Privacy</a><a href="mailto:samridhashrestha10@gmail.com">Email</a><a href="../">More apps</a></footer>
+</body>
+</html>

@@ -48,3 +48,23 @@
 - [Big Letter Word Search](https://apps.samridhashrestha.com.np/wordsearch/): Android large print word search with big, clear letters: a daily puzzle, a Sunday criss-cross, a night edition, make-your-own puzzles and 500 themed puzzles; works offline; free with ads.
 - [Privacy policy](https://apps.samridhashrestha.com.np/wordsearch/privacy.html)
 <!-- <<< wordsearch -->
+<!-- >>> ledstrip -->
+- [Pavlume](https://apps.samridhashrestha.com.np/ledstrip/): Turn your phone into the remote for Bluetooth LED strips: any color, 20 scenes, music, timers, wake-up light and an infrared remote. Try it on the page. Android app, coming soon to Google Play; free with ads.
+- [Privacy policy](https://apps.samridhashrestha.com.np/ledstrip/privacy.html)
+<!-- <<< ledstrip -->
+<!-- >>> dayssince -->
+- [Flipday](https://apps.samridhashrestha.com.np/dayssince/): Count the days since anything on a tear-off calendar: habits, chores, birthdays, couples. Free widgets, no account. Tear a page right here. Android app, coming soon to Google Play; free with ads.
+- [Privacy policy](https://apps.samridhashrestha.com.np/dayssince/privacy.html)
+<!-- <<< dayssince -->
+<!-- >>> bracket -->
+- [Brakko](https://apps.samridhashrestha.com.np/bracket/): Knockout, double elimination, league, groups and Swiss. Type the teams, tap the winners. Run a whole tournament on this page. Android app, coming soon to Google Play; free with ads.
+- [Privacy policy](https://apps.samridhashrestha.com.np/bracket/privacy.html)
+<!-- <<< bracket -->
+<!-- >>> textstopdf -->
+- [Text Messages to PDF](https://apps.samridhashrestha.com.np/textstopdf/): Turn text messages into clean pages with names, dates and photos. Print for court, black out words, back up and restore. Try it with an example chat. Android app, coming soon to Google Play; free with ads.
+- [Privacy policy](https://apps.samridhashrestha.com.np/textstopdf/privacy.html)
+<!-- <<< textstopdf -->
+<!-- >>> dogwhistle -->
+- [Dog Whistle](https://apps.samridhashrestha.com.np/dogwhistle/): A dog whistle from 1 to 22 kHz, a clicker, a sound board, a bark alarm and five training plans. Blow the whistle and check your hearing right here. Android app, coming soon to Google Play; free with ads.
+- [Privacy policy](https://apps.samridhashrestha.com.np/dogwhistle/privacy.html)
+<!-- <<< dogwhistle -->

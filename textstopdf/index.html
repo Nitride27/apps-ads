@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Export text messages to PDF: print, save and back up SMS on Android</title>
+<meta name="description" content="Turn text messages into clean pages with names, dates and photos. Print for court, black out words, back up and restore. Try it with an example chat.">
+<link rel="canonical" href="https://apps.samridhashrestha.com.np/textstopdf/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#d2d5d3">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samridha Shrestha Apps">
+<meta property="og:title" content="Export text messages to PDF: print, save and back up SMS on Android">
+<meta property="og:description" content="Turn text messages into clean pages with names, dates and photos. Print for court, black out words, back up and restore. Try it with an example chat.">
+<meta property="og:url" content="https://apps.samridhashrestha.com.np/textstopdf/">
+<meta property="og:image" content="https://apps.samridhashrestha.com.np/textstopdf/feature.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/rethink-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../app-base.css?v=1">
+<link rel="stylesheet" href="site.css?v=1">
+<script>document.documentElement.className="js"</script>
+<script defer src="../app-base.js?v=1"></script>
+<script defer src="art.js?v=1"></script>
+<script defer src="page.js?v=1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Text Messages to PDF","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","url":"https://apps.samridhashrestha.com.np/textstopdf/","image":"https://apps.samridhashrestha.com.np/textstopdf/icon.png","screenshot":"https://apps.samridhashrestha.com.np/textstopdf/shots/1.webp","description":"Turn text messages into clean pages with names, dates and photos. Print for court, black out words, back up and restore. Try it with an example chat.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
+</head>
+<body>
+<!-- Not on Google Play yet. When it is, swap each "Coming soon" line for a link to https://play.google.com/store/apps/details?id=com.textstopdf.app -->
+<a class="skip" href="#main">Skip to the page</a>
+<div class="top-bg"><header class="top wrap"><a class="brand" href="./"><img src="icon.png" width="38" height="38" alt="">Text Messages to PDF</a><nav aria-label="Page"><a href="#s">Try it</a><a href="#m">New phone</a><a href="#faq">Questions</a><a href="privacy.html">Privacy</a></nav></header></div>
+<main id="main">
+<section class="hero" aria-labelledby="h"><div class="wrap">
+<h1 id="h"><span>Texts in.</span> <span>Paper out.</span></h1>
+<div class="press" id="press"><ul class="chat" id="chat" aria-label="An example chat"></ul><div class="feed"><div class="slip" id="slip" aria-hidden="true"></div><div class="stap" id="stap"></div></div></div>
+<div class="under"><p class="lead">Turn a text conversation into clean pages with names, dates, times and photos. Print it, save it as a PDF, or keep a backup.</p><div><button class="btn acc" id="again">Print this chat</button><p class="soon">Coming soon to Google Play</p><p class="small">For Android. No account, no text limit. Ads pay for it, never on your pages.</p></div></div>
+</div></section>
+
+<section class="shop" aria-labelledby="s"><div class="wrap">
+<h2 id="s" data-rv>Print only the part that matters.</h2><p>Work on this made-up chat the way you would in the app. The page changes as you go, and the last button prints it for real.</p>
+<div class="bench"><div class="ctl">
+<div class="hist" id="hist"><div class="cols" id="cols" aria-hidden="true"></div><div class="rng"><input id="from" type="range" min="0" max="17" value="0" aria-label="First day"><input id="to" type="range" min="0" max="17" value="17" aria-label="Last day"></div></div>
+<p class="span" id="span" aria-live="polite"></p>
+<div class="seg" id="lay" role="group" aria-label="Page style"><button aria-pressed="true" data-l="list">Clean list</button><button aria-pressed="false" data-l="bub">Bubbles</button><button aria-pressed="false" data-l="court">For court</button></div>
+<label class="find">Only texts with the word <input id="word" placeholder="leak" autocomplete="off"></label>
+<div class="seg"><button id="pho" aria-pressed="true">Photos</button><button id="num" aria-pressed="false">Black out numbers</button><button id="unbo">Bring words back</button></div>
+<p class="small">Tap any word on the page to black it out. The letters are removed, not just covered.</p>
+<button class="btn acc" id="print">Print or save as PDF</button></div>
+<div class="paper" id="paper"></div></div></div></section>
+
+<section class="seal" aria-labelledby="f"><div class="wrap two"><div><h2 id="f" data-rv>Change one letter and the seal breaks.</h2><p>For court, the app can print a cover page, a case number, Bates numbers and a declaration to sign. It also gives the file a SHA-256 fingerprint, so anyone can check later that nothing was changed.</p><p>Edit the text and watch. Courts differ, so ask yours or your lawyer what they accept.</p></div>
+<div><label class="sr" for="msg">Text to seal</label><textarea id="msg" rows="3">Nov 9, 9:51 AM  Dana: He is on his way, about 20 minutes.</textarea><div class="print" id="fp" aria-hidden="true"></div><p class="hex" id="hex"></p><p class="ver" id="ver" aria-live="polite">Sealed. This is the original.</p></div></div></section>
+
+<section class="move" aria-labelledby="m"><div class="wrap"><h2 id="m" data-rv>New phone? Bring your texts.</h2><p>Back up every chat or only some, with photos, and lock the file with a password. Open it on the new phone and put the texts back. The app then reads the phone again and tells you if anything is missing.</p>
+<div class="ph2"><div class="hs"><b>Old phone</b><ul id="oldp"></ul></div><div class="file" id="filebox"><div class="fi" id="fi"><span id="fl">.zip</span></div><div class="stap" id="st2"></div></div><div class="hs"><b>New phone</b><ul id="newp"></ul></div></div>
+<div class="acts"><button class="btn" id="mv">Back up</button><button class="tg" id="lock" aria-pressed="false">Lock with a password</button><p id="mvsay" aria-live="polite">Four chats on the old phone, none on the new one.</p></div></div></section>
+
+<section class="exp" aria-labelledby="e"><div class="wrap two"><div><h2 id="e" data-rv>Or as a table. Or a web page.</h2><p>Excel, CSV, HTML, plain text, or a zip with the photos and files. A chat exported from WhatsApp prints the same way, without giving the app access to your SMS.</p><div class="seg" id="ext" role="group" aria-label="File type"><button aria-pressed="true" data-x="csv">CSV</button><button aria-pressed="false" data-x="xls">Excel</button><button aria-pressed="false" data-x="html">HTML</button><button aria-pressed="false" data-x="txt">Text</button></div></div><div class="out" id="out" tabindex="0" role="region" aria-label="Preview"></div></div></section>
+
+<section class="paints" aria-labelledby="t"><div class="wrap"><h2 id="t" data-rv>Sixteen looks. Try one on this page.</h2><div class="sw" id="sw" role="group" aria-label="Looks"></div></div></section>
+
+<section class="more" aria-labelledby="g"><div class="wrap"><h2 id="g" data-rv>Good to know</h2><ul class="facts"><li data-rv><b>Several chats, one PDF</b>Or one PDF for each month.</li><li data-rv><b>Backs up by itself</b>Every day, week or month, to a folder you pick.</li><li data-rv><b>Opens other backups</b>Many .xml backups from other apps work, to restore or only to print.</li><li data-rv><b>Some chats stay locked</b>Some RCS chats are encrypted or never saved where apps can read them. You’re told when texts may be missing.</li><li data-rv><b>Screenshots count</b>Add them to the PDF where the texts can’t be read.</li><li data-rv><b>No undelete</b>It can’t bring back texts deleted before you made a backup.</li></ul></div><ul class="shelf" tabindex="0" aria-label="Pictures of the app"><li><img src="shots/1.webp" width="500" height="889" loading="lazy" alt="A chat as a PDF"></li><li><img src="shots/2.webp" width="500" height="889" loading="lazy" alt="Choose the days"></li><li><img src="shots/3.webp" width="500" height="889" loading="lazy" alt="For court"></li><li><img src="shots/4.webp" width="500" height="889" loading="lazy" alt="Black out words"></li><li><img src="shots/5.webp" width="500" height="889" loading="lazy" alt="Your chats"></li><li><img src="shots/6.webp" width="500" height="889" loading="lazy" alt="A keepsake"></li><li><img src="shots/7.webp" width="500" height="889" loading="lazy" alt="Backup"></li><li><img src="shots/8.webp" width="500" height="889" loading="lazy" alt="Excel and more"></li></ul></section>
+<section class="faq" aria-labelledby="faq"><div class="wrap"><h2 id="faq">Questions</h2><div style="margin-top:1.6rem"><details><summary>Will a court accept it?</summary><p>Courts differ, so ask yours or your lawyer. The app gives you what is often asked for: dates and times with seconds, numbered texts, an exhibit label, Bates numbers, a declaration to sign and a SHA-256 fingerprint.</p></details><details><summary>Are my texts uploaded?</summary><p>No. Your texts, photos and contacts stay on your phone and are never used for ads.</p></details><details><summary>Why does it ask to be my SMS app?</summary><p>Android lets only the default SMS app put texts back and read some encrypted chats. The app asks only when you restore or unlock, then asks you to switch back. It never sends texts.</p></details><details><summary>Does it work with RCS chats?</summary><p>With many. Some are encrypted or never saved where other apps can read them. The app warns you when texts may be missing, and you can add screenshots.</p></details><details><summary>Can it bring back deleted texts?</summary><p>No, unless you made a backup before they were deleted.</p></details><details><summary>Are there ads on my pages?</summary><p>Never, and no watermark. The ads are in the app only.</p></details></div></div></section>
+</main>
+<footer class="foot wrap"><span>© 2026 Samridha Shrestha · MadAxe Studios</span><a href="privacy.html">Privacy</a><a href="mailto:samridhashrestha10@gmail.com">Email</a><a href="../">More apps</a><span>Not affiliated with WhatsApp or Google. The chat on this page is made up.</span></footer>
+</body>
+</html>
