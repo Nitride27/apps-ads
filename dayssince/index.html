@@ -19,12 +19,13 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app-base.css?v=1">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="../app-base.css?v=2">
+<link rel="stylesheet" href="site.css?v=2">
 <script>document.documentElement.className="js"</script>
-<script defer src="../app-base.js?v=1"></script>
-<script defer src="art.js?v=1"></script>
-<script defer src="page.js?v=1"></script>
+<script defer src="../app-base.js?v=2"></script>
+<script defer src="art.js?v=2"></script>
+<script defer src="page.js?v=2"></script>
+<script defer src="motion.js?v=2"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Flipday","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://apps.samridhashrestha.com.np/dayssince/","image":"https://apps.samridhashrestha.com.np/dayssince/icon.png","screenshot":"https://apps.samridhashrestha.com.np/dayssince/shots/1.webp","description":"Count the days since anything on a tear-off calendar: habits, chores, birthdays, couples. Free widgets, no account. Tear a page right here.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
 </head>
 <body>
@@ -48,6 +49,8 @@
 </div></div>
 <div class="wrap pilebox"><p class="stats" id="stats" aria-live="polite"></p><ol class="pile" id="pile" aria-label="Torn pages"></ol></div>
 </section>
+
+<section class="film" aria-labelledby="fm"><div class="wrap"><h2 id="fm" data-rv>A whole year in twenty seconds.</h2></div><div class="reel" id="reel"><svg class="scr" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A short film: pages fly off a calendar through spring, summer, fall and winter. On day 122 a page is torn and the count starts again. It ends at 243 days, the best run, with every day kept in the total."></svg><div class="reelbar wrap"><button type="button">Play</button><input type="range" min="0" max="1000" value="0" aria-label="Move through the film"><p></p></div></div></section>
 
 <section class="wall" aria-labelledby="w"><div class="wrap"><h2 id="w" data-rv>One nail for each thing you keep forgetting.</h2>
 <div class="slide"><label for="go">Let time pass: <b id="gone">today</b></label><input id="go" type="range" min="0" max="60" value="0"></div>

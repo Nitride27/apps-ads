@@ -19,14 +19,15 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app-base.css?v=1">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="../app-base.css?v=2">
+<link rel="stylesheet" href="site.css?v=2">
 <script>document.documentElement.className="js"</script>
-<script defer src="../app-base.js?v=1"></script>
-<script defer src="art.js?v=1"></script>
-<script defer src="tone.js?v=1"></script>
-<script defer src="courses.js?v=1"></script>
-<script defer src="page.js?v=1"></script>
+<script defer src="../app-base.js?v=2"></script>
+<script defer src="art.js?v=2"></script>
+<script defer src="tone.js?v=2"></script>
+<script defer src="courses.js?v=2"></script>
+<script defer src="page.js?v=2"></script>
+<script defer src="motion.js?v=2"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dog Whistle","operatingSystem":"Android","applicationCategory":"LifestyleApplication","url":"https://apps.samridhashrestha.com.np/dogwhistle/","image":"https://apps.samridhashrestha.com.np/dogwhistle/icon.png","screenshot":"https://apps.samridhashrestha.com.np/dogwhistle/shots/1.webp","description":"A dog whistle from 1 to 22 kHz, a clicker, a sound board, a bark alarm and five training plans. Blow the whistle and check your hearing right here.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
 </head>
 <body>
@@ -40,6 +41,8 @@
 <label class="sr" for="hz">Pitch</label><input id="hz" type="range" min="1000" max="22000" step="100" value="12000"><div class="scale" aria-hidden="true"><span>1</span><span>8</span><span>15</span><span>22 kHz</span></div>
 <div class="row"><button class="blow" id="blow" aria-pressed="false">Blow the whistle</button><div class="seg" id="mode" role="group" aria-label="Pattern"><button aria-pressed="true" data-m="steady">Steady</button><button aria-pressed="false" data-m="pulse">Pulse</button><button aria-pressed="false" data-m="fast">Fast pulse</button><button aria-pressed="false" data-m="warble">Warble</button></div><div class="seg" id="vol" role="group" aria-label="Loudness"><button aria-pressed="true" data-v=".08">Soft</button><button aria-pressed="false" data-v=".25">Medium</button></div></div>
 <p class="small">This makes a real sound. Turn your volume down first, keep it away from ears, and expect any dog in the room to look at you. Stops by itself after 30 seconds.</p></div></div></section>
+
+<section class="film" aria-labelledby="fm"><div class="wrap"><h2 id="fm" data-rv>One note, straight past the people.</h2></div><div class="reel" id="reel"><svg class="scr" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A short film: someone blows the whistle on a phone in a park. The rings pass a jogger, who hears nothing. Far away Pip lifts his ears, runs the whole way back and gets a treat."></svg><div class="reelbar wrap"><button type="button">Play</button><input type="range" min="0" max="1000" value="0" aria-label="Move through the film"><p></p></div></div></section>
 
 <section class="hear" aria-labelledby="hc"><div class="wrap two"><div><h2 id="hc" data-rv>Find the note only your dog hears.</h2><p>A tone climbs from 8 kHz. Tap the moment it vanishes. Set the whistle just above that and it becomes a quiet signal between the two of you.</p><button class="btn" id="sweep">Start the hearing check</button><p id="res" class="res" aria-live="polite">Best with headphones off and the room quiet.</p></div>
 <div class="lad" id="lad"><svg viewBox="0 0 420 400" role="img" aria-label="Hearing ranges: most people up to about 20 kHz, dogs up to about 45 kHz"></svg></div></div></section>

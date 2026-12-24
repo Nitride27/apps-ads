@@ -19,13 +19,14 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/archivo-900i.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../app-base.css?v=1">
-<link rel="stylesheet" href="site.css?v=1">
+<link rel="stylesheet" href="../app-base.css?v=2">
+<link rel="stylesheet" href="site.css?v=2">
 <script>document.documentElement.className="js"</script>
-<script defer src="../app-base.js?v=1"></script>
-<script defer src="art.js?v=1"></script>
-<script defer src="engine.js?v=1"></script>
-<script defer src="page.js?v=1"></script>
+<script defer src="../app-base.js?v=2"></script>
+<script defer src="art.js?v=2"></script>
+<script defer src="engine.js?v=2"></script>
+<script defer src="page.js?v=2"></script>
+<script defer src="motion.js?v=2"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Brakko","operatingSystem":"Android","applicationCategory":"SportsApplication","url":"https://apps.samridhashrestha.com.np/bracket/","image":"https://apps.samridhashrestha.com.np/bracket/icon.png","screenshot":"https://apps.samridhashrestha.com.np/bracket/shots/1.webp","description":"Knockout, double elimination, league, groups and Swiss. Type the teams, tap the winners. Run a whole tournament on this page.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Samridha Shrestha"}}</script>
 </head>
 <body>
@@ -46,6 +47,8 @@
 <div class="view" id="view"></div>
 <div class="won" id="won" hidden><div class="g" id="champ"></div><div><p>Champion</p><strong id="cname"></strong><button class="btn" id="poster">Save the poster</button></div></div>
 </div><p class="tip">Tap a name to send it through, tap again to take it back. Tap a score box to count a goal.</p></div></section>
+
+<section class="film" aria-labelledby="fm"><div class="wrap"><h2 id="fm" data-rv>Sixteen teams in. One out.</h2></div><div class="reel" id="reel"><svg class="scr" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A short film: sixteen team tags butt heads round by round, losers tumble away, and the winner rides the bracket lines to the middle, where Gus the goat celebrates."></svg><div class="reelbar wrap"><button type="button">Play</button><input type="range" min="0" max="1000" value="0" aria-label="Move through the film"><p></p></div></div></section>
 
 <section class="draw" aria-labelledby="dh"><div class="wrap two"><div><h2 id="dh" data-rv>The draw, name by name.</h2><p>Everybody watches one phone. Names come out of the hat one at a time, so film it for the group chat. Prefer it fair? Top seeds are kept apart until late, and byes go to them when the number is odd.</p><button class="btn gold" id="hat">Start the draw</button></div><ol class="slots" id="slots" aria-live="polite"></ol></div></section>
 
